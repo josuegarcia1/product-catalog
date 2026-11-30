@@ -1,7 +1,7 @@
 # P03 — Arquitectura técnica V1.0
 
-Fecha: 30/11/2026. Estado: PROPUESTA E04 — pendiente de aprobación expresa del propietario.
-E01, E02, E03 cerradas. D04 Editorial cálida aprobada. E05 bloqueada; este documento no crea código ni acredita implementación.
+Fecha: 30/11/2026. Estado: APROBADO — E04 cerrada por aprobación expresa del propietario el 30/11/2026.
+E01–E04 cerradas. D04 Editorial cálida aprobada. E05 autorizada y activa; este documento registra la arquitectura, no acredita pruebas ni implementación.
 
 ## 1. Decisiones de arquitectura
 Aplicación monolítica modular por funcionalidades, Next.js App Router, React Server Components por defecto, datos locales tipados y pequeñas islas cliente. Sin API propia, base de datos, autenticación, carrito, pagos ni servicios adicionales. Renderizado dinámico del catálogo en Vercel para leer los parámetros de URL; inicio y 24 fichas prerenderizados. No usar output export ni ISR innecesario. No activar funcionalidades experimentales. TypeScript estricto, sin any no justificado. D04 es la referencia visual, no un activo a incrustar en la UI.
@@ -97,4 +97,4 @@ Scripts previstos (no creados): dev, build, start, lint (eslint .), typecheck (n
 
 ## 10. Entrega y despliegue
 GitHub master como rama principal existente; commits pequeños y trazables, rama de trabajo si corresponde, revisión antes de merge; no force push. Vercel Next.js con plan existente sin activar servicios de pago; build con versiones fijadas, validar dominio real y producción; no publicar antes de E08 y autorización aplicable. No conectar servicios adicionales ni alterar otros repositorios, CV o perfil hasta cierre. Los recursos y evidencias se incorporan en etapas posteriores. El archivo binario de la referencia D04 aún no está en GitHub según diseño.
-E05 bloqueada hasta aprobación explícita de E04 y autorización de programación; versiones candidatas y umbrales requieren aprobación, compatibilidad efectiva se verifica al iniciar E05. No usar Codex.
+El propietario aprobó expresamente la arquitectura y criterios de aceptación V1.0 el 30/11/2026 y autorizó E05. Compatibilidad efectiva y versiones exactas deben verificarse al iniciar E05. No usar Codex, no modificar el CV, no contratar servicios adicionales y no desplegar antes de E08.
