@@ -1,8 +1,8 @@
 # P03 — Diseño UX/UI V1.0
 
 Fecha: 30/11/2026.
-Estado: E03 activa — referencia D04 seleccionada mediante imagen compartida por el propietario; especificación adaptada pendiente de aprobación expresa.
-E01 y E02 cerradas. E04 pendiente. Sin implementación.
+Estado: APROBADO — E03 cerrada por aprobación expresa del propietario el 30/11/2026.
+E01, E02 y E03 cerradas. E04 activa. Sin implementación.
 
 ## 1. Selección
 Se generaron seis conceptos independientes: D01 Minimalista premium, D02 Tecnología oscura, D03 Comercial moderna, D04 Editorial cálida, D05 Bento Grid y D06 Catálogo técnico. El propietario remitió la imagen D04 tras recibir las seis propuestas; se interpreta como selección visual, no como aceptación automática de funciones adicionales ni aprobación formal de E03.
@@ -28,4 +28,4 @@ Escritorio: ancho máximo razonable, sidebar de filtros de 220–260 px, rejilla
 Preparar hero y fotos individuales locales coherentes con la estética, con derechos/origen documentados, dimensiones adecuadas y texto alternativo; no utilizar captura completa de la maqueta como activo de producción. No contratar servicios adicionales. Identidad de marca final, recursos y tokens definitivos a confirmar.
 
 ## 7. Compuerta E03
-El propietario debe aprobar esta especificación adaptada antes de cerrar E03 y pasar a E04. E05 permanece bloqueada hasta aprobación de diseño y arquitectura. No utilizar Codex ni modificar CV o proyectos cerrados.
+El propietario aprobó expresamente D04 Editorial cálida y sus adaptaciones al alcance V1.0 el 30/11/2026 y autorizó el cierre E03 y la definición de E04, sin iniciar programación. E05 permanece bloqueada hasta aprobación expresa de la arquitectura y autorización de implementación. No utilizar Codex ni modificar CV o proyectos cerrados.
