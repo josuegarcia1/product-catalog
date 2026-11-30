@@ -1,7 +1,7 @@
 # P03 — Product Catalog | Alcance funcional V1.0
 
 Fecha: 30/11/2026.
-Estado: PROPUESTA DOCUMENTADA — pendiente de aprobación expresa del propietario (E01).
+Estado: APROBADO — E01 cerrada por aprobación expresa del propietario el 30/11/2026. E03 activa, sin implementación.
 E02: repositorio público verificado, rama master, README inicial, .gitignore Node y MIT.
 No se autoriza iniciar programación por la sola creación del repositorio.
 
@@ -50,11 +50,14 @@ Propuesta adicional a confirmar en E04: parámetros q, category, minPrice, maxPr
 Backend propio, base de datos, autenticación, cuentas, carrito, pagos, pedidos reales, panel administrativo, gestión real de stock, envío de datos personales, integraciones de comercio y servicios adicionales de pago. No modificar CV ni proyectos cerrados. P00 se actualizará solo tras la aceptación final de P03.
 
 ## 8. Etapas y compuertas
-E01 alcance (documentado, pendiente de aprobación); E02 repositorio (completado); E03 seis prototipos UX/UI propios y selección de diseño; E04 arquitectura técnica y contratos; E05 implementación inicial; E06 consolidación; E07 pruebas y auditoría; E08 despliegue y aceptación; E09 cierre V1.0 e incorporación al portafolio.
+E01 alcance (aprobado y cerrado); E02 repositorio (completado); E03 seis prototipos UX/UI propios y selección de diseño; E04 arquitectura técnica y contratos; E05 implementación inicial; E06 consolidación; E07 pruebas y auditoría; E08 despliegue y aceptación; E09 cierre V1.0 e incorporación al portafolio.
 E05 no comienza antes de aprobar alcance, diseño y arquitectura. No utilizar Codex.
 
 ## 9. Definición de terminado
 M01–M08 implementados y aceptados; 24 fichas válidas; pruebas automatizadas y comprobaciones manuales con resultados registrados; build reproducible; despliegue de producción validado; README con ejecución local, stack, capturas reales, limitaciones y enlaces; acta de cierre y posterior incorporación a P00 y perfil GitHub. Todo pendiente o excepción debe quedar explícito y ser aceptado, sin inventar resultados.
 
-## 10. Decisiones pendientes de aprobación
-Categorías y distribución, tamaño de página de 12, parámetros de URL, reglas exactas de relevancia, zoom accesible y matriz de anchos propuesta. Marca ficticia, identidad visual, recursos gráficos y prototipo se definirán en E03; arquitectura, versiones y umbrales técnicos en E04. Este documento no acredita implementación.
+## 10. Decisiones aprobadas y pendientes de definición
+Alcance V1.0 aprobado íntegramente: categorías y distribución, tamaño de página de 12, zoom accesible y matriz de anchos propuesta. Parámetros de URL y reglas exactas de relevancia se concretarán en E04 conforme al alcance aprobado. Marca ficticia, identidad visual, recursos gráficos y prototipo se definirán en E03; arquitectura, versiones y umbrales técnicos en E04. Este documento no acredita implementación.
+
+## 11. Registro de aprobación E01
+30/11/2026 — El propietario aprobó expresamente el alcance funcional P03 V1.0 documentado en GitHub y autorizó continuar E03 con seis prototipos UX/UI profesionales originales en imágenes separadas, sin iniciar la programación. E01 y E02 cerradas; E03 activa. E05 permanece bloqueada hasta aprobar diseño y arquitectura. No se utilizará Codex ni se modificarán el CV o los proyectos cerrados.
