@@ -1,0 +1,7 @@
+# E05 — Primer incremento de implementación V0.1
+
+Estado: iniciado, no validado integralmente. Rama feat/p03-e05-initial. Se conserva master documental hasta revisión.
+
+El entorno de ChatGPT dispone de Node 22.16.0 y npm 10.9.2, no Node 24; npm view next falló por DNS EAI_AGAIN en registry.npmjs.org. Los paquetes no se instalaron, el lockfile no existe y la compatibilidad efectiva no está acreditada. No se simuló lockfile. El manifiesto fija candidatos provisionales, TypeScript 6.0.3 y ESLint 9.39.1 sujetos a validación junto con eslint-config-next. Por este bloqueo, se adelanta en rama aislada el dominio independiente del framework y sus pruebas escritas; no se declara que la compuerta técnica de instalación esté superada. Antes de consolidar UI, ejecutar comprobación de engines/peerDependencies y avisos, resolver y fijar versiones, generar package-lock.json en Node 24, ejecutar npm ci, lint, typecheck, test, build y E2E. No usar --force ni --legacy-peer-deps.
+
+Incremento inicial: manifiesto y configuración candidata; modelos tipados; 24 registros ficticios, seis categorías, búsqueda, filtrado, relevancia, ordenamiento, paginación y relacionados; serialización de favoritos; pruebas unitarias escritas. Las rutas, UI D04, recursos de imágenes (rutas previstas aún no existentes), SEO, proveedor React y E2E quedan para el siguiente incremento. No hay despliegue ni modificación de CV, P00/P01/P02, ni contratación adicional.
