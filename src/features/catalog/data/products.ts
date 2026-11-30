@@ -1,4 +1,5 @@
 import type { Category, Product } from "../domain/models";
+import {resolveProductImages} from "./editorial";
 export const categories: Category[] = [
   {
     "id": "computacion",
@@ -25,7 +26,7 @@ export const categories: Category[] = [
     "name": "Accesorios"
   }
 ];
-export const products: Product[] = [
+const baseProducts: Product[] = [
   {
     "id": "notebook-14",
     "slug": "notebook-14",
@@ -843,4 +844,5 @@ export const products: Product[] = [
     ]
   }
 ];
+export const products: Product[] = baseProducts.map(resolveProductImages);
 export function getProduct(slug:string):Product|undefined {return products.find(p=>p.slug===slug);}
