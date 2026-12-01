@@ -15,6 +15,7 @@ P03 del portafolio profesional. En planificación: E01 alcance funcional V1.0 ap
 - [Implementación V0.2 y evidencia](docs/implementation-v0.2.md) — UI inicial y verificación parcial.
 - [Implementación V0.3](docs/implementation-v0.3.md) — recursos, mejoras y estado real de validación.
 - [Implementación V0.4](docs/implementation-v0.4.md) — diagnóstico y recuperación técnica.
+- [Seguimiento de recuperación y accesibilidad](docs/recovery-v0.4.md) — diagnóstico actualizado y corrección de foco móvil.
 - [Recursos gráficos](docs/assets.md) — importación de recursos editoriales y respaldos.
 
 Etapa activa: E05. La implementación permanece en esta rama, sin integrar a master hasta revisión. Sin despliegue de producción.

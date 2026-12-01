@@ -1,0 +1,6 @@
+# E05 V0.4 — Seguimiento de recuperación y accesibilidad
+Fecha: 01/12/2026. E05 abierta.
+
+Se volvió a consultar la rama y la ejecución Actions 46518353406. Job 142200003493: runner_id=0, steps=[], failure; la API no devuelve el detalle de la anotación. La integración de navegador requiere el contexto del navegador originario y no está disponible desde esta sesión. No se reejecutó CI sin nueva evidencia. En el entorno de ChatGPT se ejecutó npm view next@16.4.6 version --fetch-retries=0 --fetch-timeout=5000: EAI_AGAIN. No hay lockfile generado ni build integral. Se revalidó el ZIP D04 existente con Python/PIL: 49/49 hashes, dimensiones y tamaños coinciden; 299956 bytes de WebP, 24 productos. No se transfirieron los binarios a GitHub.
+
+Corrección: panel de filtros móvil devuelve el foco al botón visible al aplicar, limpiar o pulsar Escape; se elimina la key del componente exterior y se mantiene en el formulario para actualizar sus valores desde URL. Se añade caso E2E de Escape y foco; no ejecutado por bloqueo de dependencias. Sin cambios a master ni despliegue. El paquete de recuperación local permite clonar esta rama y ejecutar el script de validación existente con el ZIP original, sin push automático. E05 no puede cerrarse hasta instalación, compilación, pruebas y revisión visual.
