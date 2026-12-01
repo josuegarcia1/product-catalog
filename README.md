@@ -3,7 +3,7 @@ Catálogo demostrativo de tecnología y accesorios electrónicos. P03 del portaf
 
 ## Estado
 
-V0.5 — E05 cerrada por alcance de implementación con excepciones autorizadas el 01/12/2026; E06 consolidación activa. Código de las cuatro pantallas y ocho módulos disponible en la rama de trabajo. No se ha verificado build integral ni realizado despliegue. Las imágenes SVG de respaldo siguen activas hasta importar el paquete WebP.
+V0.5 — E05 cerrada por alcance de implementación con excepciones autorizadas el 01/12/2026; E06 consolidación cerrada por alcance y build exitoso; E07 pruebas básicas activa. Código de las cuatro pantallas y ocho módulos disponible en la rama de trabajo. Build Next.js y TypeScript completados en Vercel Hobby, destino staging (READY). [Demo de pruebas](https://product-catalog-mtc53o40h-telefonia2.vercel.app); revisión funcional interactiva pendiente. Sin promoción a producción. Las imágenes SVG de respaldo siguen activas hasta importar el paquete WebP.
 
 ## Funcionalidades
 
