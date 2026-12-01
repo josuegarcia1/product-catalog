@@ -36,3 +36,20 @@ input,select{min-height:44px;border:1px solid #A88B76;border-radius:7px;backgrou
  .filter-form label{min-width:0}.product-copy .price{overflow-wrap:anywhere}.header-inner nav{flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){.product-card{transition:none}}
+
+/* E06 — editorial categories and visible, removable search filters. */
+.featured-category-section{padding-top:32px}
+.featured-category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.featured-category-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;background:var(--beige);border:1px solid var(--line);border-radius:10px;overflow:hidden;min-height:132px}
+.featured-category-card img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:contain}
+.featured-category-copy{display:flex;flex-direction:column;gap:5px;padding:12px;min-width:0}
+.featured-category-copy strong{font:600 1.2rem Georgia,serif;color:var(--brown)}
+.featured-category-copy>span:not(.category-arrow){font-size:.85rem}
+.category-arrow{color:var(--brown);display:grid;place-items:center;border-radius:50%;width:30px;height:30px;background:var(--white);align-self:flex-end}
+.active-filters{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 16px}
+.active-filter-title{font-size:.86rem;color:var(--brown);font-weight:600}
+.filter-chip{display:inline-flex;align-items:center;gap:10px;min-height:44px;border-radius:7px;border:1px solid var(--line);background:var(--white);color:var(--brown);padding:7px 12px;font-size:.86rem;overflow-wrap:anywhere;max-width:100%}
+.filter-chip span{font-size:1.3rem;line-height:1}
+.clear-active-filters{color:var(--rust);font-size:.86rem;font-weight:600;padding:10px 4px}
+@media(max-width:1000px){.featured-category-copy{padding:8px}.featured-category-copy strong{font-size:1.05rem}}
+@media(max-width:760px){.featured-category-grid{grid-template-columns:1fr}.featured-category-card{min-height:104px;grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}.featured-category-card img{max-height:132px}.featured-category-copy{padding:12px}.featured-category-section{padding-top:24px}}

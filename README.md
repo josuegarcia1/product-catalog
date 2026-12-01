@@ -1,24 +1,40 @@
-# product-catalog
-Professional product catalog built with Next.js, React and TypeScript.
+# Product Catalog
+Catálogo demostrativo de tecnología y accesorios electrónicos. P03 del portafolio de desarrollo de software.
 
 ## Estado
 
-P03 del portafolio profesional. En planificación: E01 alcance funcional V1.0 aprobado por el propietario el 30/11/2026 y E02 repositorio verificado. E03 diseño UX/UI D04 Editorial cálida aprobado y cerrado el 30/11/2026. E04 arquitectura técnica aprobada y cerrada el 30/11/2026. E05 implementación inicial autorizada y activa en rama de trabajo. Incremento V0.4: recuperación de dependencias candidata y validación local guiada; refinamiento D04, filtros móviles desplegables, navegación de filtros normalizada y soporte para importar imágenes WebP; SVG de respaldo hasta incorporar el paquete gráfico. Dominio verificado aisladamente con 14/14 comprobaciones Node; CI falló antes de ejecutar pasos, instalación, lockfile, compilación Next.js y pruebas visuales pendientes. Sin despliegue.
+V0.5 — E05 cerrada por alcance de implementación con excepciones autorizadas el 01/12/2026; E06 consolidación activa. Código de las cuatro pantallas y ocho módulos disponible en la rama de trabajo. No se ha verificado build integral ni realizado despliegue. Las imágenes SVG de respaldo siguen activas hasta importar el paquete WebP.
+
+## Funcionalidades
+
+- Inicio editorial D04 y acceso directo a las seis categorías.
+- 24 productos, búsqueda, filtros combinados, ordenamiento y paginación.
+- Fichas individuales con galería, especificaciones y relacionados.
+- Favoritos persistentes mediante LocalStorage.
+- Metadatos, sitemap y robots, con noindex mientras no se configure un origen real.
+- Diseño responsive y navegación con teclado prevista.
+
+## Tecnologías y ejecución
+
+Next.js App Router, React, TypeScript, Tailwind CSS, Vitest y Playwright. Node 24 LTS. Sin backend, cuentas, carrito ni pagos.
+
+En la raíz del repositorio, con Node 24 y acceso a npm:
+
+```bash
+npm install
+npm run dev
+```
+
+Abrir http://localhost:3000. Para comprobar el candidato: npm run build. Las dependencias están fijadas en el manifiesto, pero todavía falta generar y verificar el lockfile de este proyecto. No usar npm ci hasta disponer del lockfile.
 
 ## Documentación
 
-- [Alcance funcional V1.0](docs/scope-v1.md) — aprobado.
-- [Diseño UX/UI V1.0](docs/design-v1.md) — aprobado y cerrado.
-- [Arquitectura técnica V1.0](docs/architecture-v1.md) — aprobado y cerrado.
+- [Alcance](docs/scope-v1.md), [diseño D04](docs/design-v1.md), [arquitectura](docs/architecture-v1.md).
+- [V0.1](docs/implementation-v0.1.md), [V0.2](docs/implementation-v0.2.md), [V0.3](docs/implementation-v0.3.md), [V0.4](docs/implementation-v0.4.md).
+- [Consolidación V0.5 y excepciones](docs/consolidation-v0.5.md).
+- [Recursos gráficos](docs/assets.md).
 
-- [Implementación inicial V0.1](docs/implementation-v0.1.md) — avance y bloqueo de dependencias.
-- [Implementación V0.2 y evidencia](docs/implementation-v0.2.md) — UI inicial y verificación parcial.
-- [Implementación V0.3](docs/implementation-v0.3.md) — recursos, mejoras y estado real de validación.
-- [Implementación V0.4](docs/implementation-v0.4.md) — diagnóstico y recuperación técnica.
-- [Seguimiento de recuperación y accesibilidad](docs/recovery-v0.4.md) — diagnóstico actualizado y corrección de foco móvil.
-- [Recursos gráficos](docs/assets.md) — importación de recursos editoriales y respaldos.
-
-Etapa activa: E05. La implementación permanece en esta rama, sin integrar a master hasta revisión. Sin despliegue de producción.
+Dominio: 14/14 comprobaciones independientes en V0.2; no equivalen a Vitest ni a un build completo. QA avanzada, CI, lockfile reproducible y revisión de recursos quedan pendientes según la excepción documentada. No incorporar aún al portafolio público hasta disponer de una demo funcional verificada. No se realizaron cambios en master.
 
 ## Licencia
 
