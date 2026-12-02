@@ -3,7 +3,7 @@ Catálogo demostrativo de tecnología y accesorios electrónicos. P03 del portaf
 
 ## Estado
 
-V0.5 — E05 cerrada por alcance de implementación con excepciones autorizadas el 01/12/2026; E06 consolidación cerrada por alcance y build exitoso; E07 pruebas básicas activa. Código de las cuatro pantallas y ocho módulos disponible en la rama de trabajo. Build Next.js y TypeScript completados en Vercel Hobby, destino staging (READY). [Demo de pruebas](https://product-catalog-mtc53o40h-telefonia2.vercel.app); revisión funcional interactiva pendiente. Sin promoción a producción. Las imágenes SVG de respaldo siguen activas hasta importar el paquete WebP.
+V1.0 — publicado el 01/12/2026 en Vercel. E07 aceptada por alcance básico, E08 producción completada. [Demo de producción](https://product-catalog-zeta-dun.vercel.app). Build Next.js y TypeScript correctos, 24 fichas y 49 SVG comprobados por HTTP. El candidato publicado conserva la implementación V0.5 y su versión de manifiesto. CI, pruebas de navegador y WebP diferidos por decisión del propietario.
 
 ## Funcionalidades
 
@@ -34,7 +34,7 @@ Abrir http://localhost:3000. Para comprobar el candidato: npm run build. Las dep
 - [Consolidación V0.5 y excepciones](docs/consolidation-v0.5.md).
 - [Recursos gráficos](docs/assets.md).
 
-Dominio: 14/14 comprobaciones independientes en V0.2; no equivalen a Vitest ni a un build completo. QA avanzada, CI, lockfile reproducible y revisión de recursos quedan pendientes según la excepción documentada. No incorporar aún al portafolio público hasta disponer de una demo funcional verificada. No se realizaron cambios en master.
+Validación documentada en [E07 HTTP](docs/qa-e07-coverage-v0.5.md), [regresión aislada](docs/qa-e07-local-and-e08-preflight.md) y [Playwright alternativo](docs/qa-e07-vercel-playwright.md). No se afirma aprobación de las pruebas de interacción bloqueadas. Deployment de producción: dpl_2cXzAbtkSWY2nZK2dL47ExpiASBA; origen canónico HTTPS, indexación y sitemap de 26 rutas confirmados. Lockfile y QA avanzada pendientes de mantenimiento.
 
 ## Licencia
 
