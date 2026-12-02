@@ -1,0 +1,1 @@
+export function Footer(){return <footer className="site-footer"><div className="shell footer-inner"><strong>Product Catalog</strong><span>Catálogo demostrativo · Precios y disponibilidad referenciales · Sin ventas</span></div></footer>}
